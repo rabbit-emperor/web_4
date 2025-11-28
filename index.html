@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Завдання</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background:#f0f0f0;
+            padding: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 8px 0;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .block {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        h2 { margin-top: 0; }
+    </style>
+</head>
+<body>
+
+    <h1>Практичні завдання з JavaScript</h1>
+
+    <div class="block">
+        <h2>1. IIFE — мова браузера</h2>
+        <button onclick="runIIFE()">Запустити</button>
+    </div>
+
+    <div class="block">
+        <h2>2. Масиви: map, filter, reduce</h2>
+        <button onclick="runArrayMethods()">Запустити</button>
+    </div>
+
+    <div class="block">
+        <h2>3. Функція sumAll (...rest)</h2>
+        <button onclick="runSumAll()">Запустити</button>
+    </div>
+
+    <div class="block">
+        <h2>4. Робота з Map</h2>
+        <button onclick="runMapExample()">Запустити</button>
+    </div>
+
+    <div class="block">
+        <h2>5. call / apply — зміна контексту</h2>
+        <button onclick="runCallApply()">Запустити</button>
+    </div>
+
+    <div class="block">
+        <h2>6. Замикання — лічильник</h2>
+        <button onclick="runCounter()">Запустити (3 рази)</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
